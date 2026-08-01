@@ -1,0 +1,82 @@
+{
+  "feature": "cadastro-tenant",
+  "timestamp": "2026-08-01T19:24:21.921Z",
+  "gitRev": "9b4c2c7",
+  "command": "npx jest --ci --json --outputFile=.spec/verification/raw.json",
+  "reporter": "jest-json",
+  "exitCode": 0,
+  "testsParsed": 44,
+  "results": {
+    "AC-007": {
+      "status": "pass",
+      "testName": "TenantsService @spec:AC-007 cria a empresa e o administrador juntos, empresa ACTIVE e admin ADMIN @spec:AC-007 cria a empresa e o administrador juntos, empresa ACTIVE e admin ADMIN",
+      "method": "jest-json"
+    },
+    "AC-008": {
+      "status": "pass",
+      "testName": "TenantsService @spec:AC-008 não cria nenhum registro de empresa quando a criação do usuário falha (e-mail já cadastrado) @spec:AC-008 não cria nenhum registro de empresa quando a criação do usuário falha (e-mail já cadastrado)",
+      "method": "jest-json"
+    },
+    "AC-009": {
+      "status": "pass",
+      "testName": "CreateTenantDto @spec:AC-009 recusa CNPJ com dígito verificador inválido @spec:AC-009 recusa CNPJ com dígito verificador inválido",
+      "method": "jest-json"
+    },
+    "AC-010": {
+      "status": "pass",
+      "testName": "CreateTenantDto @spec:AC-010 recusa CPF do responsável com dígito verificador inválido @spec:AC-010 recusa CPF do responsável com dígito verificador inválido",
+      "method": "jest-json"
+    },
+    "AC-011": {
+      "status": "pass",
+      "testName": "Tenants (e2e) POST /tenants recusa CNPJ já cadastrado com 409 @spec:AC-011 POST /tenants recusa CNPJ já cadastrado com 409 @spec:AC-011",
+      "method": "jest-json"
+    },
+    "AC-012": {
+      "status": "pass",
+      "testName": "Tenants (e2e) POST /tenants recusa e-mail de login já usado com 409 @spec:AC-012 POST /tenants recusa e-mail de login já usado com 409 @spec:AC-012",
+      "method": "jest-json"
+    },
+    "AC-013": {
+      "status": "pass",
+      "testName": "CreateTenantDto @spec:AC-013 recusa senha com menos de 8 caracteres @spec:AC-013 recusa senha com menos de 8 caracteres",
+      "method": "jest-json"
+    },
+    "AC-014": {
+      "status": "pass",
+      "testName": "TenantsService @spec:AC-014 armazena a senha só como hash bcrypt, nunca em texto claro @spec:AC-014 armazena a senha só como hash bcrypt, nunca em texto claro",
+      "method": "jest-json"
+    },
+    "AC-015": {
+      "status": "pass",
+      "testName": "CreateTenantDto @spec:AC-015 aceita payload sem nenhum dado fiscal ou financeiro @spec:AC-015 aceita payload sem nenhum dado fiscal ou financeiro",
+      "method": "jest-json"
+    },
+    "AC-016": {
+      "status": "pass",
+      "testName": "Tenants (e2e) GET /tenants/:id retorna os dados cadastrais sem informações sensíveis @spec:AC-016 GET /tenants/:id retorna os dados cadastrais sem informações sensíveis @spec:AC-016",
+      "method": "jest-json"
+    },
+    "AC-017": {
+      "status": "pass",
+      "testName": "Tenants (e2e) GET /tenants/:id avisa 404 quando o tenant não existe @spec:AC-017 GET /tenants/:id avisa 404 quando o tenant não existe @spec:AC-017",
+      "method": "jest-json"
+    },
+    "AC-018": {
+      "status": "pass",
+      "testName": "Tenants (e2e) GET /tenants/availability/cnpj/:cnpj informa disponibilidade e recusa CNPJ malformado @spec:AC-018 GET /tenants/availability/cnpj/:cnpj informa disponibilidade e recusa CNPJ malformado @spec:AC-018",
+      "method": "jest-json"
+    },
+    "AC-019": {
+      "status": "pass",
+      "testName": "Tenants (e2e) GET /tenants/availability/email/:email informa disponibilidade do e-mail @spec:AC-019 GET /tenants/availability/email/:email informa disponibilidade do e-mail @spec:AC-019",
+      "method": "jest-json"
+    },
+    "AC-020": {
+      "status": "pass",
+      "testName": "Tenants Swagger doc (e2e) GET /docs/json descreve todas as rotas do cadastro com schemas e erros 400/404/409 @spec:AC-020 GET /docs/json descreve todas as rotas do cadastro com schemas e erros 400/404/409 @spec:AC-020",
+      "method": "jest-json"
+    }
+  },
+  "principles": {}
+}

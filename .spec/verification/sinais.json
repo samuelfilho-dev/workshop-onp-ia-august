@@ -441,6 +441,24 @@
       "primeiraVez": "2026-08-01T19:05:00.766Z",
       "ultimaVez": "2026-08-01T19:05:00.766Z",
       "gitRev": "fc99bc5"
+    },
+    "VERIFY_OBSOLETO::fundacao-projeto::—": {
+      "codigo": "VERIFY_OBSOLETO",
+      "feature": "fundacao-projeto",
+      "ref": "—",
+      "ocorrencias": 1,
+      "primeiraVez": "2026-08-01T19:24:22.777Z",
+      "ultimaVez": "2026-08-01T19:24:22.778Z",
+      "gitRev": "9b4c2c7"
+    },
+    "PRINCIPIO_VIOLADO::—::P-002": {
+      "codigo": "PRINCIPIO_VIOLADO",
+      "feature": "—",
+      "ref": "P-002",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-08-01T19:24:22.778Z",
+      "ultimaVez": "2026-08-01T19:25:13.600Z",
+      "gitRev": "68431f9"
     }
   }
 }
