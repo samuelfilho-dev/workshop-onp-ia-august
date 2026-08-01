@@ -20,8 +20,7 @@
 - Esforço: alto
 - Notas: rotas do Design (POST /tenants 201, GET /tenants/:id 200/404, GET availability cnpj/email). Erros de domínio → 409 via exception filter ou mapeamento no controller. e2e sobe a app com configureApp (src/app.setup.ts) e o repository em memória — cobre o fluxo do wizard de ponta a ponta. Depende de T-004 e T-005 (já concluídas quando esta rodar). Tag @spec:AC-xxx no TÍTULO de cada teste. Não pare para fazer perguntas: execute, rode npx jest e commite.
 
-## T-007 — Documentação Swagger das rotas do cadastro [pendente]
-
+## T-007 — Documentação Swagger das rotas do cadastro [concluida]
 - Refs: US-008, AC-020
 - Arquivos: src/modules/tenants/tenants.controller.ts, src/modules/tenants/dto/create-tenant.dto.ts, src/modules/tenants/dto/tenant-response.dto.ts, src/modules/tenants/dto/availability-response.dto.ts, test/tenants-swagger.e2e-spec.ts
 - Esforço: medio
