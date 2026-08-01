@@ -16,8 +16,7 @@ class PrismaServiceStub {
 }
 
 describe('AppModule (boot)', () => {
-  // @spec:AC-001
-  it('compila e inicializa sem Postgres/Redis no ar', async () => {
+  it('compila e inicializa sem Postgres/Redis no ar @spec:AC-001', async () => {
     const moduleRef = await Test.createTestingModule({
       imports: [AppModule],
     })

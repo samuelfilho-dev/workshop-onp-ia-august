@@ -4,7 +4,7 @@
 
 ## T-001 — Configurar Jest/ts-jest, dependências e teste de boot [concluida]
 - Refs: US-001, AC-001
-- Arquivos: package.json, jest.config.ts, test/app.boot.spec.ts
+- Arquivos: package.json, jest.config.js, test/app.boot.spec.ts, src/app.module.ts, src/modules/customers/customers.module.ts, src/modules/notifications/notifications.module.ts, src/modules/orders/orders.controller.ts, src/modules/orders/orders.module.ts, src/modules/orders/orders.repository.ts, src/modules/orders/orders.service.ts, src/modules/restaurants/restaurants.module.ts, src/modules/scheduling/scheduling.module.ts, src/shared/database/prisma.module.ts, src/shared/database/prisma.service.ts, src/shared/errors/domain.error.ts, src/shared/queue/queue.module.ts, src/shared/realtime/realtime.module.ts
 - Esforço: medio
 - Notas: AMBIENTE JÁ PREPARADO pelo orquestrador — todas as dependências (jest, ts-jest, @types/jest, @nestjs/swagger, bcryptjs, @types/bcryptjs) JÁ ESTÃO instaladas em node_modules e o script `test` = `jest` já existe no package.json; NÃO rode npm install (não é permitido no ambiente headless). Crie jest.config.ts (ts-jest, testEnvironment node, roots test/ e src/) e o teste de boot, que compila o AppModule com dublês para PrismaService e conexão BullMQ (sem Postgres/Redis no ar). Rode os testes com `npx jest`. Não pare para fazer perguntas: execute, rode os testes e commite.
 

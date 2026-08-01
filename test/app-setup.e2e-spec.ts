@@ -59,8 +59,7 @@ describe('configureApp (Swagger + validação global)', () => {
     await app.close();
   });
 
-  // @spec:AC-005
-  it('publica o documento OpenAPI em /docs (UI) e /docs/json (documento)', async () => {
+  it('publica o documento OpenAPI em /docs (UI) e /docs/json (documento) @spec:AC-005', async () => {
     const ui = await app.inject({ method: 'GET', url: '/docs' });
     expect(ui.statusCode).toBe(200);
 
@@ -73,8 +72,7 @@ describe('configureApp (Swagger + validação global)', () => {
     expect(document.paths).toBeDefined();
   });
 
-  // @spec:AC-006
-  it('rejeita com 400 payload com campo de tipo errado e campo desconhecido', async () => {
+  it('rejeita com 400 payload com campo de tipo errado e campo desconhecido @spec:AC-006', async () => {
     const response = await app.inject({
       method: 'POST',
       url: '/test-validacao',

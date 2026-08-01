@@ -38,8 +38,7 @@ describe('prisma schema (Tenant/User)', () => {
   describe('Tenant', () => {
     const tenant = extractModel(schema, 'Tenant');
 
-    // @spec:AC-002
-    it('define a empresa (tenant) com cnpj único e demais campos exigidos', () => {
+    it('define a empresa (tenant) com cnpj único e demais campos exigidos @spec:AC-002', () => {
       expect(tenant).toMatch(/cnpj\s+String\s+@unique/);
 
       for (const requiredField of [
@@ -84,8 +83,7 @@ describe('prisma schema (Tenant/User)', () => {
   describe('User', () => {
     const user = extractModel(schema, 'User');
 
-    // @spec:AC-003
-    it('define o usuário pessoa física vinculado ao tenant', () => {
+    it('define o usuário pessoa física vinculado ao tenant @spec:AC-003', () => {
       expect(user).toMatch(/tenantId\s+String/);
       expect(user).toMatch(/tenant\s+Tenant\s+@relation\(/);
       expect(user).toMatch(/email\s+String\s+@unique/);
@@ -103,8 +101,7 @@ describe('prisma schema (Tenant/User)', () => {
 });
 
 describe('migration inicial (prisma/migrations/000_init/migration.sql)', () => {
-  // @spec:AC-004
-  it('cria as tabelas tenants e users com unique indexes e a FK users.tenant_id -> tenants.id', () => {
+  it('cria as tabelas tenants e users com unique indexes e a FK users.tenant_id -> tenants.id @spec:AC-004', () => {
     expect(migration).toMatch(/CREATE TABLE "tenants"/);
     expect(migration).toMatch(/CREATE TABLE "users"/);
 
