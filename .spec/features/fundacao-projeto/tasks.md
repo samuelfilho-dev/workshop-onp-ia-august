@@ -14,8 +14,7 @@
 - Esforço: medio
 - Notas: enums `TenantStatus` (ACTIVE, SUSPENDED — PENDING_VERIFICATION fica de fora: decisão do produto foi nascer ACTIVE), `RegimeTributario` (MEI, SIMPLES_NACIONAL, LUCRO_PRESUMIDO, LUCRO_REAL), `UserRole` (ADMIN), `TipoConta` (CORRENTE, POUPANCA, PAGAMENTO). Índices únicos: tenants.cnpj, users.email, users.cpf. Índice composto users(tenant_id) para o padrão do ADR-001. O teste valida o schema (parse) e o SQL da migration.
 
-## T-003 — Setup compartilhado da aplicação: Swagger + validação global [pendente]
-
+## T-003 — Setup compartilhado da aplicação: Swagger + validação global [concluida]
 - Refs: US-003, US-004, AC-005, AC-006
 - Arquivos: src/app.setup.ts, src/main.ts, test/app-setup.e2e-spec.ts
 - Esforço: medio
