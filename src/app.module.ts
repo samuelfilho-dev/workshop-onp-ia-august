@@ -5,6 +5,7 @@ import { NotificationsModule } from './modules/notifications/notifications.modul
 import { OrdersModule } from './modules/orders/orders.module';
 import { RestaurantsModule } from './modules/restaurants/restaurants.module';
 import { SchedulingModule } from './modules/scheduling/scheduling.module';
+import { TenantsModule } from './modules/tenants/tenants.module';
 import { PrismaModule } from './shared/database/prisma.module';
 import { QueueModule } from './shared/queue/queue.module';
 import { RealtimeModule } from './shared/realtime/realtime.module';
@@ -20,6 +21,7 @@ import { RealtimeModule } from './shared/realtime/realtime.module';
     RestaurantsModule,
     CustomersModule,
     NotificationsModule,
+    TenantsModule,
   ],
 })
 export class AppModule {}
