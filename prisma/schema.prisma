@@ -8,3 +8,94 @@ datasource db {
 
 // Models entram na primeira feature (Specify → Design).
 // AD-004: escrita disputada usa lock otimista (coluna version) e unique constraints (RFC-001 §6).
+
+enum TenantStatus {
+  ACTIVE
+  SUSPENDED
+}
+
+enum RegimeTributario {
+  MEI
+  SIMPLES_NACIONAL
+  LUCRO_PRESUMIDO
+  LUCRO_REAL
+}
+
+enum TipoConta {
+  CORRENTE
+  POUPANCA
+  PAGAMENTO
+}
+
+enum UserRole {
+  ADMIN
+}
+
+// ADR-001: tenant = restaurante (pessoa jurídica); banco único, schema compartilhado, tenant_id como discriminador.
+model Tenant {
+  id String @id @default(uuid()) @db.Uuid
+
+  // Identificação
+  cnpj         String @unique
+  razaoSocial  String @map("razao_social")
+  nomeFantasia String @map("nome_fantasia")
+  categoria    String
+
+  // Contato
+  emailComercial String @map("email_comercial")
+  telefone       String
+
+  // Endereço
+  cep                 String
+  logradouro          String
+  numero              String
+  complemento         String?
+  bairro              String
+  cidade              String
+  uf                  String
+  codigoMunicipioIbge String? @map("codigo_municipio_ibge")
+
+  // Dados fiscais (opcionais — completados depois no painel)
+  inscricaoEstadual  String?           @map("inscricao_estadual")
+  inscricaoMunicipal String?           @map("inscricao_municipal")
+  cnaePrincipal      String?           @map("cnae_principal")
+  regimeTributario   RegimeTributario? @map("regime_tributario")
+
+  // Dados financeiros (opcionais — completados depois no painel)
+  banco     String?
+  agencia   String?
+  conta     String?
+  tipoConta TipoConta? @map("tipo_conta")
+  chavePix  String?    @map("chave_pix")
+
+  status TenantStatus @default(ACTIVE)
+
+  createdAt DateTime @default(now()) @map("created_at")
+  updatedAt DateTime @updatedAt @map("updated_at")
+
+  users User[]
+
+  @@map("tenants")
+}
+
+// Pessoa física vinculada ao tenant (quem loga é a pessoa, não a empresa).
+model User {
+  id String @id @default(uuid()) @db.Uuid
+
+  tenantId String @map("tenant_id") @db.Uuid
+  tenant   Tenant @relation(fields: [tenantId], references: [id])
+
+  email        String @unique
+  cpf          String @unique
+  nomeCompleto String @map("nome_completo")
+  telefone     String
+  senhaHash    String @map("senha_hash")
+
+  role UserRole @default(ADMIN)
+
+  createdAt DateTime @default(now()) @map("created_at")
+  updatedAt DateTime @updatedAt @map("updated_at")
+
+  @@index([tenantId])
+  @@map("users")
+}
