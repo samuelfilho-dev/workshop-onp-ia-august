@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# executar-tarefas.sh — gerado por `onp-spec plano fundacao-projeto` em 2026-08-01 18:44
+# executar-tarefas.sh — gerado por `onp-spec plano fundacao-projeto` em 2026-08-01 18:52
 # NÃO edite à mão: mudou tasks.md ou a config, regenere o plano.
 #
 # uso:
@@ -14,7 +14,7 @@
 set -u
 set -o pipefail
 
-RUN_ID='agendamento-api-fundacao-projeto-msaq05oc'
+RUN_ID='agendamento-api-fundacao-projeto-msaqao2g'
 FEATURE='fundacao-projeto'
 BASE_BRANCH='spec/fundacao-projeto'
 ENGINE='.claude/skills/onp-spec-driven/scripts/onp-spec.mjs'

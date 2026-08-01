@@ -1,6 +1,6 @@
 # Plano de execução — fundacao-projeto
 
-> gerado por `onp-spec plano` em 2026-08-01 18:44 — NÃO edite à mão;
+> gerado por `onp-spec plano` em 2026-08-01 18:52 — NÃO edite à mão;
 > mudou tasks.md ou a config? Regenere: `onp-spec plano fundacao-projeto --sequencial`
 
 ## Resumo — o que vai acontecer
