@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "proximoId": 3,
+  "licoes": [
+    {
+      "id": "L-001",
+      "texto": "A tag @spec:AC-xxx vale apenas no TÍTULO do teste (it('... @spec:AC-001')); em comentário acima do teste o verify não a enxerga e o critério fica sem prova",
+      "chave": "AC_SEM_TESTE::a tag spec ac xxx vale apenas no titulo do teste it spec ac 001 em comentario acima do teste o verify nao a enxerga e o criterio fica sem prova",
+      "sinal": "AC_SEM_TESTE",
+      "escopo": null,
+      "status": "candidata",
+      "recorrencia": 1,
+      "features": [
+        "fundacao-projeto"
+      ],
+      "evidencias": [
+        {
+          "fonte": "AC-001",
+          "feature": "fundacao-projeto",
+          "quando": "2026-08-01T19:25:50.775Z",
+          "gitRev": "816117c"
+        }
+      ],
+      "penalidades": 0,
+      "criadaEm": "2026-08-01T19:25:50.775Z",
+      "ultimaVez": "2026-08-01T19:25:50.775Z"
+    },
+    {
+      "id": "L-002",
+      "texto": "Ao concluir uma tarefa, confira se os nomes em Arquivos: do tasks.md batem com os arquivos realmente criados (ex.: jest.config.js vs jest.config.ts) e corrija o mapeamento na hora",
+      "chave": "ARQUIVO_INEXISTENTE::ao concluir uma tarefa confira se os nomes em arquivos do tasks md batem com os arquivos realmente criados ex jest config js vs jest config ts e corrija o mapeamento na hora",
+      "sinal": "ARQUIVO_INEXISTENTE",
+      "escopo": null,
+      "status": "candidata",
+      "recorrencia": 1,
+      "features": [
+        "fundacao-projeto"
+      ],
+      "evidencias": [
+        {
+          "fonte": "T-001",
+          "feature": "fundacao-projeto",
+          "quando": "2026-08-01T19:25:50.927Z",
+          "gitRev": "fc99bc5"
+        }
+      ],
+      "penalidades": 0,
+      "criadaEm": "2026-08-01T19:25:50.927Z",
+      "ultimaVez": "2026-08-01T19:25:50.927Z"
+    }
+  ]
+}
