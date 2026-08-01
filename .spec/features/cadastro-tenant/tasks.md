@@ -2,8 +2,7 @@
 
 > feature: cadastro-tenant
 
-## T-004 — Validadores de CNPJ/CPF/senha e DTOs do cadastro [pendente]
-
+## T-004 — Validadores de CNPJ/CPF/senha e DTOs do cadastro [concluida]
 - Refs: US-005, AC-009, AC-010, AC-013, AC-015
 - Arquivos: src/shared/validation/cnpj.validator.ts, src/shared/validation/cpf.validator.ts, src/shared/validation/cnpj.validator.spec.ts, src/shared/validation/cpf.validator.spec.ts, src/modules/tenants/dto/create-tenant.dto.ts, src/modules/tenants/dto/tenant-response.dto.ts, src/modules/tenants/dto/availability-response.dto.ts, src/modules/tenants/dto/create-tenant.dto.spec.ts
 - Esforço: medio
