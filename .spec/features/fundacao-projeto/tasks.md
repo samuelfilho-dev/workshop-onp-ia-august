@@ -2,8 +2,7 @@
 
 > feature: fundacao-projeto
 
-## T-001 — Configurar Jest/ts-jest, dependências e teste de boot [pendente]
-
+## T-001 — Configurar Jest/ts-jest, dependências e teste de boot [concluida]
 - Refs: US-001, AC-001
 - Arquivos: package.json, jest.config.ts, test/app.boot.spec.ts
 - Esforço: medio
