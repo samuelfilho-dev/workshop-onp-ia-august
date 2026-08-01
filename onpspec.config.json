@@ -1,0 +1,12 @@
+{
+  "testCommand": "npx jest --ci --json --outputFile=.spec/verification/raw.json",
+  "reporter": "jest-json",
+  "reporterOutputFile": ".spec/verification/raw.json",
+  "testGlobs": [
+    "test/**",
+    "src/**/*.spec.ts"
+  ],
+  "srcGlobs": [
+    "src/**"
+  ]
+}

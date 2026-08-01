@@ -1,0 +1,10 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+// Models entram na primeira feature (Specify → Design).
+// AD-004: escrita disputada usa lock otimista (coluna version) e unique constraints (RFC-001 §6).

@@ -1,0 +1,12 @@
+node_modules
+dist
+coverage
+*.tsbuildinfo
+.env
+.env.local
+.git
+.specs
+.claude
+README.md
+docker-compose.yml
+Dockerfile
