@@ -8,7 +8,7 @@
 - Esforço: medio
 - Notas: AMBIENTE JÁ PREPARADO pelo orquestrador — todas as dependências (jest, ts-jest, @types/jest, @nestjs/swagger, bcryptjs, @types/bcryptjs) JÁ ESTÃO instaladas em node_modules e o script `test` = `jest` já existe no package.json; NÃO rode npm install (não é permitido no ambiente headless). Crie jest.config.ts (ts-jest, testEnvironment node, roots test/ e src/) e o teste de boot, que compila o AppModule com dublês para PrismaService e conexão BullMQ (sem Postgres/Redis no ar). Rode os testes com `npx jest`. Não pare para fazer perguntas: execute, rode os testes e commite.
 
-## T-002 — Modelos Prisma Tenant/User e migration inicial [pendente]
+## T-002 — Modelos Prisma Tenant/User e migration inicial [concluida]
 - Refs: US-002, AC-002, AC-003, AC-004
 - Arquivos: prisma/schema.prisma, prisma/migrations/000_init/migration.sql, prisma/migrations/migration_lock.toml, test/prisma-schema.spec.ts
 - Esforço: medio
