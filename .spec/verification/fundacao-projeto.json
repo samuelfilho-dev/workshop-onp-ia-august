@@ -1,0 +1,42 @@
+{
+  "feature": "fundacao-projeto",
+  "timestamp": "2026-08-01T19:06:45.739Z",
+  "gitRev": "864251e",
+  "command": "npx jest --ci --json --outputFile=.spec/verification/raw.json",
+  "reporter": "jest-json",
+  "exitCode": 0,
+  "testsParsed": 8,
+  "results": {
+    "AC-001": {
+      "status": "pass",
+      "testName": "AppModule (boot) compila e inicializa sem Postgres/Redis no ar @spec:AC-001 compila e inicializa sem Postgres/Redis no ar @spec:AC-001",
+      "method": "jest-json"
+    },
+    "AC-002": {
+      "status": "pass",
+      "testName": "prisma schema (Tenant/User) Tenant define a empresa (tenant) com cnpj único e demais campos exigidos @spec:AC-002 define a empresa (tenant) com cnpj único e demais campos exigidos @spec:AC-002",
+      "method": "jest-json"
+    },
+    "AC-003": {
+      "status": "pass",
+      "testName": "prisma schema (Tenant/User) User define o usuário pessoa física vinculado ao tenant @spec:AC-003 define o usuário pessoa física vinculado ao tenant @spec:AC-003",
+      "method": "jest-json"
+    },
+    "AC-004": {
+      "status": "pass",
+      "testName": "migration inicial (prisma/migrations/000_init/migration.sql) cria as tabelas tenants e users com unique indexes e a FK users.tenant_id -> tenants.id @spec:AC-004 cria as tabelas tenants e users com unique indexes e a FK users.tenant_id -> tenants.id @spec:AC-004",
+      "method": "jest-json"
+    },
+    "AC-005": {
+      "status": "pass",
+      "testName": "configureApp (Swagger + validação global) publica o documento OpenAPI em /docs (UI) e /docs/json (documento) @spec:AC-005 publica o documento OpenAPI em /docs (UI) e /docs/json (documento) @spec:AC-005",
+      "method": "jest-json"
+    },
+    "AC-006": {
+      "status": "pass",
+      "testName": "configureApp (Swagger + validação global) rejeita com 400 payload com campo de tipo errado e campo desconhecido @spec:AC-006 rejeita com 400 payload com campo de tipo errado e campo desconhecido @spec:AC-006",
+      "method": "jest-json"
+    }
+  },
+  "principles": {}
+}

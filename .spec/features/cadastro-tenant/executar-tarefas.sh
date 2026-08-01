@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# executar-tarefas.sh — gerado por `onp-spec plano cadastro-tenant` em 2026-08-01 18:44
+# executar-tarefas.sh — gerado por `onp-spec plano cadastro-tenant` em 2026-08-01 19:08
 # NÃO edite à mão: mudou tasks.md ou a config, regenere o plano.
 #
 # uso:
@@ -14,7 +14,7 @@
 set -u
 set -o pipefail
 
-RUN_ID='agendamento-api-cadastro-tenant-msaq05u7'
+RUN_ID='agendamento-api-cadastro-tenant-msaqux7h'
 FEATURE='cadastro-tenant'
 BASE_BRANCH='spec/cadastro-tenant'
 ENGINE='.claude/skills/onp-spec-driven/scripts/onp-spec.mjs'
