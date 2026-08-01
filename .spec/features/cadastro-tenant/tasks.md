@@ -8,8 +8,7 @@
 - Esforço: medio
 - Notas: validadores custom class-validator com algoritmo de dígito verificador (rejeitam sequências repetidas tipo 111.111.111-11); aceitam com/sem máscara e normalizam para dígitos (ASM-007). Senha: min 8, ao menos 1 letra e 1 número. DTO aninhado: `{ empresa: {...}, responsavel: {...} }` espelhando as etapas do wizard; campos fiscais/financeiros opcionais (AC-015). A fundação já está concluída: jest configurado (jest.config.js), bcryptjs e @nestjs/swagger instalados, configureApp em src/app.setup.ts. A tag de rastreio @spec:AC-xxx vai NO TÍTULO do teste (it('... @spec:AC-009')), nunca em comentário. Não pare para fazer perguntas: execute, rode npx jest e commite.
 
-## T-005 — Repositório, dublê em memória e serviço de cadastro atômico [pendente]
-
+## T-005 — Repositório, dublê em memória e serviço de cadastro atômico [concluida]
 - Refs: US-005, AC-007, AC-008, AC-014
 - Arquivos: src/modules/tenants/tenants.repository.ts, src/modules/tenants/testing/in-memory-tenants.repository.ts, src/modules/tenants/tenants.service.ts, src/modules/tenants/tenants.service.spec.ts
 - Esforço: alto
