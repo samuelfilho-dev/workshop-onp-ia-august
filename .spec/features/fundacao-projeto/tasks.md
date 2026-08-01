@@ -8,8 +8,7 @@
 - Esforço: medio
 - Notas: instala TODAS as dependências novas do projeto nesta tarefa (jest, ts-jest, @types/jest, supertest não é necessário — Fastify usa inject —, @nestjs/swagger, bcryptjs, @types/bcryptjs), para que package.json não seja tocado por outras tarefas. Script `test` = `jest`. O teste de boot compila o AppModule com dublês para PrismaService e conexão BullMQ (sem Postgres/Redis no ar).
 
-## T-002 — Modelos Prisma Tenant/User e migration inicial [pendente]
-
+## T-002 — Modelos Prisma Tenant/User e migration inicial [concluida]
 - Refs: US-002, AC-002, AC-003, AC-004
 - Arquivos: prisma/schema.prisma, prisma/migrations/000_init/migration.sql, prisma/migrations/migration_lock.toml, test/prisma-schema.spec.ts
 - Esforço: medio
