@@ -14,8 +14,7 @@
 - Esforço: alto
 - Notas: interface `TenantsRepository` (token DI) com `createTenantWithAdmin` transacional (implementação Prisma usa `$transaction`; unique violation P2002 vira erro de domínio CnpjJaCadastrado/EmailJaCadastrado/CpfJaCadastrado). Dublê em memória reproduz as constraints únicas e a atomicidade — é ele que os testes usam (ASM-001 da fundação). Tag @spec:AC-xxx no TÍTULO de cada teste. Não pare para fazer perguntas: execute, rode npx jest e commite. Service faz hash bcrypt (ASM-006) antes de persistir; nunca loga/retorna senha. Depende de T-004 (tipos dos DTOs).
 
-## T-006 — Controller, rotas POST/GET e wiring do módulo [pendente]
-
+## T-006 — Controller, rotas POST/GET e wiring do módulo [concluida]
 - Refs: US-005, US-006, US-007, AC-007, AC-008, AC-011, AC-012, AC-015, AC-016, AC-017, AC-018, AC-019
 - Arquivos: src/modules/tenants/tenants.controller.ts, src/modules/tenants/tenants.module.ts, src/app.module.ts, test/tenants.e2e-spec.ts
 - Esforço: alto
