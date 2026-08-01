@@ -1,11 +1,11 @@
 {
   "feature": "fundacao-projeto",
-  "timestamp": "2026-08-01T18:49:31.170Z",
-  "gitRev": "816117c",
+  "timestamp": "2026-08-01T19:05:00.322Z",
+  "gitRev": "fc99bc5",
   "command": "npx jest --ci --json --outputFile=.spec/verification/raw.json",
   "reporter": "jest-json",
-  "exitCode": 1,
-  "testsParsed": 0,
+  "exitCode": 0,
+  "testsParsed": 8,
   "results": {},
   "principles": {}
 }
